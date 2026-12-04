@@ -1,0 +1,217 @@
+{
+ "ref": "FB1764",
+ "langue_source": "it",
+ "langue_cible": "fr",
+ "voix": {
+  "id": "f623e3d9a6fc4cfca05dffae6041701f",
+  "repli_id": "f623e3d9a6fc4cfca05dffae6041701f",
+  "vitesse_max": 1.07
+ },
+ "lignes": [
+  {
+   "id": "S1",
+   "texte": "Il y a une chose que personne ne comprend sur les chaussettes en coton.",
+   "debut": 0.06,
+   "fin_fenetre": 3.54
+  },
+  {
+   "id": "S2",
+   "texte": "Le coton absorbe l'humidité de tes pieds, mais il ne la laisse jamais vraiment ressortir.",
+   "debut": 3.54,
+   "fin_fenetre": 8.3
+  },
+  {
+   "id": "S3",
+   "texte": "Elle reste là, contre ta peau, pendant des heures.",
+   "debut": 8.3,
+   "fin_fenetre": 11.12
+  },
+  {
+   "id": "S4",
+   "texte": "Et c'est ce mélange de chaleur et d'humidité que redoutent les podologues.",
+   "debut": 11.12,
+   "fin_fenetre": 15.4
+  },
+  {
+   "id": "S5",
+   "texte": "Avec le temps, ça offre aux bactéries le terrain parfait pour proliférer.",
+   "debut": 15.4,
+   "fin_fenetre": 19.02
+  },
+  {
+   "id": "S6",
+   "texte": "Changer de chaussettes ou se laver les pieds ne suffit pas.",
+   "debut": 19.48,
+   "fin_fenetre": 22.0
+  },
+  {
+   "id": "S7",
+   "texte": "Ça ne s'améliore pas pour autant.",
+   "debut": 22.26,
+   "fin_fenetre": 23.94
+  },
+  {
+   "id": "S8",
+   "texte": "Parce que le problème, ce n'est pas la chaussette que tu changes, c'est la matière que tu portes.",
+   "debut": 23.94,
+   "fin_fenetre": 28.68
+  },
+  {
+   "id": "S9",
+   "texte": "C'est pour ça que chez nous, on a remplacé le coton par le bambou, une fibre qui absorbe bien mieux l'humidité et la laisse enfin s'évaporer.",
+   "debut": 28.96,
+   "fin_fenetre": 36.68
+  },
+  {
+   "id": "S10",
+   "texte": "Et on l'a tissé avec des milliers de micro-perforations pour faire circuler l'air partout.",
+   "debut": 37.46,
+   "fin_fenetre": 43.04
+  },
+  {
+   "id": "S11",
+   "texte": "Le résultat ?",
+   "debut": 43.04,
+   "fin_fenetre": 43.98
+  },
+  {
+   "id": "S12",
+   "texte": "Une matière super douce, naturellement antibactérienne, qui ne garde pas les odeurs.",
+   "debut": 43.98,
+   "fin_fenetre": 49.52
+  },
+  {
+   "id": "S13",
+   "texte": "Frais en été, chaud en hiver, et ça enveloppe le pied sans jamais serrer.",
+   "debut": 49.52,
+   "fin_fenetre": 55.16
+  },
+  {
+   "id": "S14",
+   "texte": "Et en ce moment, il y a une offre spéciale.",
+   "debut": 55.16,
+   "fin_fenetre": 57.76
+  },
+  {
+   "id": "S15",
+   "texte": "Quatre paires achetées, quatre offertes.",
+   "debut": 57.76,
+   "fin_fenetre": 60.12
+  },
+  {
+   "id": "S16",
+   "texte": "Ne rate pas cette offre.",
+   "debut": 60.12,
+   "fin_fenetre": 61.58
+  }
+ ],
+ "mix": {
+  "fond": "aucun"
+ },
+ "rendu": {
+  "zones_vmake": [
+   {
+    "images": [
+     0,
+     1841
+    ],
+    "rect": [
+     40,
+     905,
+     680,
+     1100
+    ],
+    "adoucir": 8
+   }
+  ],
+  "encodeur": "x264",
+  "crf": 18,
+  "patches": [
+   {
+    "images": [
+     1730,
+     1841
+    ],
+    "rect": [
+     150,
+     212,
+     570,
+     286
+    ],
+    "remplir": [
+     0,
+     148,
+     75
+    ],
+    "lignes": [
+     {
+      "texte": "→ COMMANDER",
+      "x": 360,
+      "y": 249,
+      "taille": 38,
+      "graisse": 800,
+      "couleur": [
+       255,
+       255,
+       255
+      ],
+      "ancre": "mm"
+     }
+    ]
+   }
+  ],
+  "sous_titres": {
+   "mode": "mots",
+   "y": 985,
+   "taille": 32,
+   "graisse": 700,
+   "couleur": [
+    255,
+    255,
+    255
+   ],
+   "couleur_ombre": [
+    0,
+    0,
+    0
+   ],
+   "decalage": [
+    1,
+    2
+   ],
+   "trait": 3,
+   "max_mots": 5,
+   "max_car": 26,
+   "fusion_min": 0.4
+  }
+ },
+ "marque": "(aucune, « chez nous »)",
+ "produit": "chaussettes en bambou",
+ "site": "",
+ "offre": "offre spéciale 4 achetées 4 offertes, sans date de fin (demande élève)",
+ "controle": {
+  "sans_voix": [
+   "COMMANDER"
+  ],
+  "duree_min_sous_titre": 0.3
+ },
+ "notes": "Diagnostic : sous-titres blancs mot surligné vert, sans fond, y~985 -> Vmake + effacement des rectangles verts (script vert.py, clean_vmake_brut -> clean_vmake_orig). Bouton ORDER NOW -> COMMANDER. Takeami -> 'chez nous'. Offre sans date de fin. Voix = clone de la narratrice (droits confirmés) en drama-3 avec consigne d'accent français (s2.1-pro gardait l'accent italien), atempo 1.07, silences coupés. Miroir images 0-324. Sans musique.",
+ "bilan": {
+  "duree_source_s": 61.6,
+  "vmake_s": 68,
+  "caracteres_elevenlabs": 3600,
+  "replicate_appels": 1,
+  "reprises": 18,
+  "problemes": [
+   "Clone Fish (MCP) en s2.1-pro : fort accent italien (11/16 phrases reconnues italien) -> drama-3 + consigne '[accent français natif]' : 16/16 en français",
+   "drama-3 plus lent + silences en début/fin -> atempo 1.07 + silenceremove",
+   "Vmake laisse les rectangles verts du karaoké et le bouton vert vide ; mots suivants du karaoké affichés en transparence dans la source (invisibles pour Vmake) -> inpainting OpenCV + flou léger sur la fin",
+   "2e passe Vmake sur la fin (6,4 s) : rien détecté",
+   "Bouton ORDER NOW -> COMMANDER, offre sans date de fin, Takeami -> chez nous",
+   "Élève : accent italien encore audible avec le clone -> voix 'voix femme FR' (celle des vidéos 1 et 2)",
+   "Voix d'origine = homme (136 Hz) ; j'avais supposé une femme d'après l'image -> 'Voix décontractée jeune homme' (choix élève). Toujours mesurer la hauteur de voix au diagnostic.",
+   "Élève : 'voix parfaitement similaire' -> voix d'homme créée sur mesure (design_voice) + drama-3 consigne 'énergique et dynamique'",
+   "Bug de mon côté : boucle 'while read' + ffmpeg sans -nostdin -> ffmpeg avalait la liste, seule S1 téléchargée, v04 livrée avec S2-S16 de l'ancienne voix (femme). Corrigé (-nostdin) + contrôle de la hauteur de voix de chaque phrase et de la vidéo finale."
+  ]
+ }
+}
