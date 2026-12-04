@@ -1,0 +1,177 @@
+{
+ "ref": "FB1473",
+ "langue_source": "it",
+ "langue_cible": "fr",
+ "voix": {
+  "id": "f623e3d9a6fc4cfca05dffae6041701f",
+  "repli_id": "f623e3d9a6fc4cfca05dffae6041701f",
+  "vitesse_max": 1.07
+ },
+ "lignes": [
+  {
+   "id": "L1",
+   "texte": "Essayez nos chaussettes une seule fois, et vous jetterez toutes celles qui dorment dans votre tiroir.",
+   "debut": 0.06,
+   "fin_fenetre": 6.06
+  },
+  {
+   "id": "L2",
+   "texte": "Chez nous, on a créé des chaussettes en fibre de bambou,",
+   "debut": 6.06,
+   "fin_fenetre": 9.4
+  },
+  {
+   "id": "L3",
+   "texte": "douces, élastiques, confortables toute la journée.",
+   "debut": 9.4,
+   "fin_fenetre": 12.12
+  },
+  {
+   "id": "L4",
+   "texte": "Mais une bonne chaussette, ce n'est pas juste agréable à porter,",
+   "debut": 12.52,
+   "fin_fenetre": 15.32
+  },
+  {
+   "id": "L5",
+   "texte": "elle doit aussi s'adapter à tout ce que vit votre pied, toute la journée.",
+   "debut": 15.68,
+   "fin_fenetre": 19.3
+  },
+  {
+   "id": "L6",
+   "texte": "C'est pour ça que le bambou fait ce que le coton ne fait pas : il régule la température,",
+   "debut": 19.53,
+   "fin_fenetre": 23.84
+  },
+  {
+   "id": "L7",
+   "texte": "même quand il fait chaud, et laisse circuler l'air pour évacuer la sueur,",
+   "debut": 24.27,
+   "fin_fenetre": 27.54
+  },
+  {
+   "id": "L8",
+   "texte": "et limite naturellement les bactéries des mauvaises odeurs en fin de journée.",
+   "debut": 28.3,
+   "fin_fenetre": 32.38
+  },
+  {
+   "id": "L9",
+   "texte": "Résultat : une matière qu'on ne remarque plus,",
+   "debut": 32.38,
+   "fin_fenetre": 34.96
+  },
+  {
+   "id": "L10",
+   "texte": "parce qu'elle fait exactement ce qu'on attend d'elle, sans qu'on ait à y penser.",
+   "debut": 35.18,
+   "fin_fenetre": 39.14
+  },
+  {
+   "id": "L11",
+   "texte": "En ce moment, pour quatre paires achetées, vous recevez quatre paires offertes.",
+   "debut": 39.14,
+   "fin_fenetre": 43.64
+  },
+  {
+   "id": "L12",
+   "texte": "À vous de faire la différence.",
+   "debut": 43.64,
+   "fin_fenetre": 45.86
+  }
+ ],
+ "mix": {
+  "fond": "aucun"
+ },
+ "rendu": {
+  "crf": 17,
+  "zones_vmake": "auto",
+  "textes": [
+   {
+    "images": [
+     0,
+     90
+    ],
+    "lignes": [
+     "Regarde la peau sèche"
+    ],
+    "y": 815,
+    "taille": 46
+   },
+   {
+    "images": [
+     0,
+     90
+    ],
+    "lignes": [
+     "de mes pieds disparaître"
+    ],
+    "y": 870,
+    "taille": 46
+   },
+   {
+    "images": [
+     0,
+     90
+    ],
+    "lignes": [
+     "(En promo aujourd'hui + livraison offerte)"
+    ],
+    "y": 925,
+    "taille": 25,
+    "graisse": 500
+   },
+   {
+    "images": [
+     714,
+     913
+    ],
+    "lignes": [
+     "1 acheté = 1 offert !"
+    ],
+    "y": 855,
+    "taille": 48
+   }
+  ],
+  "sous_titres": {
+   "mode": "phrase",
+   "y": 1020,
+   "taille": 30,
+   "couleur": [
+    255,
+    255,
+    255
+   ],
+   "couleur_ombre": [
+    0,
+    0,
+    0
+   ],
+   "decalage": [
+    1,
+    2
+   ],
+   "max_car_ligne": 30
+  }
+ },
+ "marque": "(aucune)",
+ "produit": "chaussettes bambou",
+ "site": "",
+ "offre": "4 achetées 4 offertes, sans date",
+ "controle": {
+  "sans_voix": [],
+  "duree_min_sous_titre": 0.3
+ },
+ "bilan": {
+  "duree_source_s": 45.9,
+  "vmake_s": 45.9,
+  "caracteres_elevenlabs": 2300,
+  "replicate_appels": 0,
+  "reprises": 2,
+  "problemes": [
+   "Même méthode que FB1764/AD5 (voix homme A dynamique, Takeami -> nous)",
+   "Effacement de l'italien laissait des traces -> bandeau noir réduit (choix élève : cadre si traces)"
+  ]
+ }
+}
