@@ -1,0 +1,154 @@
+{
+ "ref": "AD5",
+ "langue_source": "it",
+ "langue_cible": "fr",
+ "voix": {
+  "id": "f623e3d9a6fc4cfca05dffae6041701f",
+  "repli_id": "f623e3d9a6fc4cfca05dffae6041701f",
+  "vitesse_max": 1.07
+ },
+ "lignes": [
+  {
+   "id": "L1",
+   "texte": "C'est la pire chose qui puisse arriver à tes chevilles.",
+   "debut": 0.06,
+   "fin_fenetre": 3.28
+  },
+  {
+   "id": "L2",
+   "texte": "Ça détruit ton confort, ça comprime ta circulation, oui, ça abîme tes chevilles tous les jours.",
+   "debut": 3.28,
+   "fin_fenetre": 8.96
+  },
+  {
+   "id": "L3",
+   "texte": "La vérité, c'est que la plupart des hommes portent ces chaussettes tous les jours,",
+   "debut": 9.19,
+   "fin_fenetre": 13.1
+  },
+  {
+   "id": "L4",
+   "texte": "et se demandent pourquoi ils ont toujours ces marques profondes et les jambes lourdes.",
+   "debut": 13.17,
+   "fin_fenetre": 17.8
+  },
+  {
+   "id": "L5",
+   "texte": "La meilleure solution, ce n'est pas d'acheter des chaussettes de compression inconfortables,",
+   "debut": 17.8,
+   "fin_fenetre": 21.9
+  },
+  {
+   "id": "L6",
+   "texte": "ni de prendre des modèles bas de gamme qui s'usent en trois lavages,",
+   "debut": 22.09,
+   "fin_fenetre": 25.58
+  },
+  {
+   "id": "L7",
+   "texte": "et encore moins ces marques hors de prix, qui ne font pas mieux que les autres.",
+   "debut": 25.58,
+   "fin_fenetre": 30.48
+  },
+  {
+   "id": "L8",
+   "texte": "Nos chaussettes sont différentes : leur bord en fibre de bambou est doux mais parfait, il ne serre jamais les chevilles,",
+   "debut": 30.48,
+   "fin_fenetre": 36.62
+  },
+  {
+   "id": "L9",
+   "texte": "doux pour la peau, sans marques, et il respire : tes pieds restent au sec toute la journée.",
+   "debut": 37.36,
+   "fin_fenetre": 42.46
+  },
+  {
+   "id": "L10",
+   "texte": "C'est la nouvelle référence de ce que doit être une chaussette : pensée pour maintenir sans serrer,",
+   "debut": 42.54,
+   "fin_fenetre": 48.06
+  },
+  {
+   "id": "L11",
+   "texte": "résistante et incroyablement confortable.",
+   "debut": 48.06,
+   "fin_fenetre": 50.66
+  },
+  {
+   "id": "L12",
+   "texte": "Rejoins la révolution, clique maintenant et profite de l'offre spéciale : quatre paires achetées, quatre offertes.",
+   "debut": 50.71,
+   "fin_fenetre": 57.44
+  }
+ ],
+ "mix": {
+  "fond": "aucun"
+ },
+ "rendu": {
+  "zones_vmake": [
+   {
+    "images": [
+     0,
+     1719
+    ],
+    "rect": [
+     40,
+     905,
+     680,
+     1100
+    ],
+    "adoucir": 8
+   }
+  ],
+  "encodeur": "x264",
+  "crf": 18,
+  "sous_titres": {
+   "mode": "mots",
+   "y": 985,
+   "taille": 32,
+   "graisse": 700,
+   "couleur": [
+    255,
+    255,
+    255
+   ],
+   "couleur_ombre": [
+    0,
+    0,
+    0
+   ],
+   "decalage": [
+    1,
+    2
+   ],
+   "trait": 3,
+   "max_mots": 5,
+   "max_car": 26,
+   "fusion_min": 0.4
+  }
+ },
+ "marque": "(aucune)",
+ "produit": "chaussettes bambou",
+ "site": "",
+ "offre": "offre spéciale 4 achetées 4 offertes, sans date de fin",
+ "controle": {
+  "sans_voix": [],
+  "duree_min_sous_titre": 0.3
+ },
+ "notes": "Même annonceur que FB1764. Voix homme (125 Hz) -> voix sur mesure 'FB1764 homme A' drama-3 dynamique, atempo 1.08. Takeami -> 'nos chaussettes'. Offre sans 'solo per oggi'. Miroir images 0-264 (coupe à 265). Nettoyage vert + fantômes par inpainting (nettoie_tout.py). Sans musique.",
+ "bilan": {
+  "duree_source_s": 57.4,
+  "vmake_s": 57.4,
+  "caracteres_elevenlabs": 2700,
+  "replicate_appels": 0,
+  "reprises": 2,
+  "problemes": [
+   "Texte italien en 7 très longues phrases -> recoupé en 12 morceaux calés sur les mots (analyse.json réécrit)",
+   "Voix sur mesure homme A réutilisée (validée par l'élève sur FB1764)",
+   "L3 et L9 raccourcies pour le calage",
+   "Une pause de 1,4 s vers 29 s (avant 'Nos chaussettes sont différentes')",
+   "Élève : trop de flou sous les sous-titres -> image d'origine partout, Vmake seulement sur les pixels changés (compose.py), restes verts et mots italiens en transparence fondus localement (fantomes2.py)",
+   "Élève : garder le surlignage vert -> sous-titres karaoké maison (mot prononcé sur fond vert, mots suivants en transparence), karaoke.py + assemblage ffmpeg"
+  ]
+ }
+}
