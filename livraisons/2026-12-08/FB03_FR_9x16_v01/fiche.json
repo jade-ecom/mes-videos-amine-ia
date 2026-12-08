@@ -9,7 +9,7 @@
  },
  "lignes": [],
  "mix": {
-  "fond": "bruitage généré Fish Audio (sans musique)"
+  "fond": "son d'origine (musique) baissé de 18 dB"
  },
  "rendu": {
   "blocs": [
@@ -127,7 +127,8 @@
    "Encadrés repérés par détection de blanc (scipy) sur src miroir ; blocs manuels",
    "Contrôle : fausse alerte texte visible (points blancs d'une couverture), images 274 et 292",
    "4:5 : recadrage y=100 (et non 170) pour garder les encadrés du haut (y=121)",
-   "Retour élève : 1er bruitage inaudible / 'on dirait un bug' (ambiance -23 LUFS, sans pics) -> 2e bruitage feux d'artifice nets, mixé à -17 LUFS (5 000 crédits de plus)"
+   "Retour élève : 1er bruitage inaudible / 'on dirait un bug' (ambiance -23 LUFS, sans pics) -> 2e bruitage feux d'artifice nets, mixé à -17 LUFS (5 000 crédits de plus)",
+   "Retour élève : 2e bruitage 'on entend rien' -> abandon des bruitages générés ; son d'origine (musique) baissé de 18 dB, à la demande de l'élève. 10 000 crédits Fish dépensés pour rien : pour un son sans musique, proposer d'abord la musique d'origine très basse"
   ]
  }
 }
