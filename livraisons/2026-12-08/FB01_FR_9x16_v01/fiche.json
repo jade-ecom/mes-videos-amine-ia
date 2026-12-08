@@ -3,7 +3,7 @@
  "langue_source": "de",
  "langue_cible": "fr",
  "voix": {
-  "id": "85af0f2890bf4bb89be822a6d5831830",
+  "id": "9a80c28750b4443cbd0fd300220add88",
   "repli_id": "",
   "vitesse_max": 1.07
  },
@@ -11,133 +11,141 @@
   {
    "id": "S1",
    "texte": "Chaque réveillon, Maman tient bon.",
-   "debut": 0.38,
-   "fin_fenetre": 2.36
+   "debut": 0.1,
+   "fin_fenetre": 2.36,
+   "vitesse": 1.07
   },
   {
    "id": "S2",
    "texte": "Cette fois, j'ai ça.",
-   "debut": 2.45,
+   "debut": 2.217,
    "fin_fenetre": 3.66
   },
   {
    "id": "S3",
    "texte": "Avant, elle a tout essayé.",
-   "debut": 3.87,
-   "fin_fenetre": 5.38
+   "debut": 3.518,
+   "fin_fenetre": 5.38,
+   "vitesse": 1.07
   },
   {
    "id": "S4",
    "texte": "Volets fermés, bruit blanc à fond, l'autoroute en pleine nuit, des gouttes, même un cachet.",
-   "debut": 5.81,
+   "debut": 4.942,
    "fin_fenetre": 10.7
   },
   {
    "id": "S5",
    "texte": "J'entends quatre fois mieux.",
-   "debut": 11.04,
-   "fin_fenetre": 12.5
+   "debut": 10.263,
+   "fin_fenetre": 12.5,
+   "vitesse": 0.92
   },
   {
    "id": "S6",
    "texte": "Rien n'a protégé mes oreilles.",
-   "debut": 13.17,
+   "debut": 12.276,
    "fin_fenetre": 14.46
   },
   {
    "id": "S7",
    "texte": "Au final, elle me serre dans la salle de bain.",
-   "debut": 15.16,
+   "debut": 14.285,
    "fin_fenetre": 17.68
   },
   {
    "id": "S8",
    "texte": "Elle a peur que mon cœur s'arrête.",
-   "debut": 17.72,
-   "fin_fenetre": 19.9
+   "debut": 17.4,
+   "fin_fenetre": 19.9,
+   "vitesse": 0.92
   },
   {
    "id": "S9",
    "texte": "À minuit, c'est la fête.",
-   "debut": 19.94,
+   "debut": 19.755,
    "fin_fenetre": 21.66
   },
   {
    "id": "S10",
    "texte": "Maman tient bon.",
-   "debut": 21.7,
+   "debut": 21.499,
    "fin_fenetre": 22.86
   },
   {
    "id": "S11",
    "texte": "Pour moi.",
-   "debut": 22.99,
+   "debut": 22.747,
    "fin_fenetre": 23.78
   },
   {
    "id": "S12",
    "texte": "Et puis, il y a eu ça.",
-   "debut": 23.82,
+   "debut": 23.657,
    "fin_fenetre": 26.2
   },
   {
    "id": "S13",
-   "texte": "Au début, pas compris.",
-   "debut": 26.3,
+   "texte": "Au début, j'ai pas compris.",
+   "debut": 26.201,
    "fin_fenetre": 27.72
   },
   {
    "id": "S14",
-   "texte": "Quelques friandises plus tard, si.",
-   "debut": 28.19,
-   "fin_fenetre": 29.36
+   "texte": "Avec des friandises, si.",
+   "debut": 27.519,
+   "fin_fenetre": 29.36,
+   "vitesse": 1.07
   },
   {
    "id": "S15",
    "texte": "Écoute.",
-   "debut": 29.95,
+   "debut": 29.306,
    "fin_fenetre": 30.52
   },
   {
    "id": "S16",
    "texte": "Le boum est là.",
-   "debut": 30.87,
-   "fin_fenetre": 32.0
+   "debut": 30.269,
+   "fin_fenetre": 32.0,
+   "vitesse": 0.9
   },
   {
    "id": "S17",
-   "texte": "Juste un plop étouffé.",
-   "debut": 32.1,
+   "texte": "Juste un petit plop.",
+   "debut": 31.903,
    "fin_fenetre": 33.36
   },
   {
    "id": "S18",
-   "texte": "À minuit, sur ses genoux.",
-   "debut": 33.86,
+   "texte": "À minuit, je suis sur ses genoux.",
+   "debut": 33.149,
    "fin_fenetre": 36.12
   },
   {
    "id": "S19",
    "texte": "Tu peux me lâcher, Maman.",
-   "debut": 36.16,
-   "fin_fenetre": 37.5
+   "debut": 36.095,
+   "fin_fenetre": 37.5,
+   "vitesse": 1.0
   },
   {
    "id": "S20",
    "texte": "Je dors déjà.",
-   "debut": 37.54,
+   "debut": 37.319,
    "fin_fenetre": 38.74
   },
   {
    "id": "S21",
-   "texte": "Pas plus calme ?",
-   "debut": 38.78,
-   "fin_fenetre": 40.36
+   "texte": "Pas de réveillon plus calme ?",
+   "debut": 38.616,
+   "fin_fenetre": 40.36,
+   "vitesse": 1.07
   },
   {
    "id": "S22",
    "texte": "Remboursé !",
-   "debut": 40.4,
+   "debut": 40.307,
    "fin_fenetre": 41.76
   }
  ],
@@ -184,15 +192,6 @@
      620
     ],
     "adoucir": 12
-   }
-  ],
-  "remplacements": [
-   {
-    "images": [
-     1000,
-     1002
-    ],
-    "image": 999
    }
   ],
   "patches": [
@@ -352,16 +351,20 @@
  "bilan": {
   "duree_source_s": 42.07,
   "vmake_s": 42,
-  "caracteres_elevenlabs": 1057,
+  "caracteres_elevenlabs": 2980,
   "replicate_appels": 1,
-  "reprises": 5,
+  "reprises": 7,
   "problemes": [
    "Replicate : prediction refusée par urllib (Cloudflare 1010), passée avec curl ; sortie renvoyée en data URI (base64) au lieu d'une URL",
    "Vmake : zones auto non fiables, zones manuelles ; Vmake rend 1000 images sur 1003",
    "Miroir des 10 premières s fait sur src.mp4 et clean_vmake.mp4 avant le rendu (non prévu par rendu.py)",
    "Texte à l'écran 'Stundenlang' (sans voix) retiré : chevauchait le sous-titre S7 décalé par enchainer",
    "Voix enfantine : Whisper signale 3 écarts (S14, S17, S20) probablement dus au timbre ; reclonage nécessaire pour raccourcir 4 phrases",
-   "Brief : élève n'avait pas répondu marque/offre avec le premier ok"
+   "Brief : élève n'avait pas répondu marque/offre avec le premier ok",
+   "Retour élève v1 : accent allemand du clone + voix pas assez dynamique -> voix publique Fish Audio 'ENFANT 2A' (9a80c287...) choisie par l'élève parmi 4 essais",
+   "Retour élève v1 : 'bug à chaque changement d'image' = Vmake avait perdu 3 images (décalage +1 à 241, +2 à 482, +3 à 723) ; clean_vmake recalé image par image. vmake.py devrait détecter les pertes au milieu, pas seulement à la fin",
+   "Intonation : balises d'émotion Fish S1 '(sad)' etc. en tête de texte, retirées ensuite de tts/*.json et de la fiche (voix.py ne les gère pas : réécoute les compte comme mots manquants)",
+   "Rythme : chaque tts commence par ~0,2-0,3 s de silence ; enchainer.py cumulait jusqu'à 1,4 s de retard ; débuts recalés pour que le 1er mot tombe sur le début source"
   ]
  }
 }
