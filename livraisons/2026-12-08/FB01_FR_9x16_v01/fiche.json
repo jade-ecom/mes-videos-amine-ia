@@ -137,16 +137,17 @@
   },
   {
    "id": "S21",
-   "texte": "Pas de réveillon plus calme ?",
-   "debut": 38.616,
+   "texte": "Ton chien reste stressé ?",
+   "debut": 38.66,
    "fin_fenetre": 40.36,
-   "vitesse": 1.07
+   "vitesse": 1.0
   },
   {
    "id": "S22",
-   "texte": "Remboursé !",
-   "debut": 40.307,
-   "fin_fenetre": 41.76
+   "texte": "On te rembourse !",
+   "debut": 40.27,
+   "fin_fenetre": 41.76,
+   "vitesse": 1.07
   }
  ],
  "mix": {
@@ -351,9 +352,9 @@
  "bilan": {
   "duree_source_s": 42.07,
   "vmake_s": 42,
-  "caracteres_elevenlabs": 2980,
+  "caracteres_elevenlabs": 3116,
   "replicate_appels": 1,
-  "reprises": 7,
+  "reprises": 10,
   "problemes": [
    "Replicate : prediction refusée par urllib (Cloudflare 1010), passée avec curl ; sortie renvoyée en data URI (base64) au lieu d'une URL",
    "Vmake : zones auto non fiables, zones manuelles ; Vmake rend 1000 images sur 1003",
@@ -361,10 +362,11 @@
    "Texte à l'écran 'Stundenlang' (sans voix) retiré : chevauchait le sous-titre S7 décalé par enchainer",
    "Voix enfantine : Whisper signale 3 écarts (S14, S17, S20) probablement dus au timbre ; reclonage nécessaire pour raccourcir 4 phrases",
    "Brief : élève n'avait pas répondu marque/offre avec le premier ok",
-   "Retour élève v1 : accent allemand du clone + voix pas assez dynamique -> voix publique Fish Audio 'ENFANT 2A' (9a80c287...) choisie par l'élève parmi 4 essais",
-   "Retour élève v1 : 'bug à chaque changement d'image' = Vmake avait perdu 3 images (décalage +1 à 241, +2 à 482, +3 à 723) ; clean_vmake recalé image par image. vmake.py devrait détecter les pertes au milieu, pas seulement à la fin",
-   "Intonation : balises d'émotion Fish S1 '(sad)' etc. en tête de texte, retirées ensuite de tts/*.json et de la fiche (voix.py ne les gère pas : réécoute les compte comme mots manquants)",
-   "Rythme : chaque tts commence par ~0,2-0,3 s de silence ; enchainer.py cumulait jusqu'à 1,4 s de retard ; débuts recalés pour que le 1er mot tombe sur le début source"
+   "Retour élève v1 : accent du clone + voix pas assez dynamique -> voix publique Fish Audio 'ENFANT 2A' choisie par l'élève parmi 4 essais",
+   "Retour élève v1 : saut aux changements de plan = Vmake avait perdu 3 images au milieu (+1 à 241, +2 à 482, +3 à 723) ; clean_vmake recalé image par image",
+   "Intonation : balises d'émotion Fish S1 en tête de texte, retirées ensuite de tts/*.json et de la fiche (voix.py les compte comme mots manquants)",
+   "Rythme : ~0,2-0,3 s de silence en tête de chaque tts, enchainer.py cumulait 1,4 s de retard ; débuts recalés sur le 1er mot source",
+   "Retour élève v2 : fin peu claire 'Pas de réveillon plus calme ? Remboursé !' -> 'Ton chien reste stressé ? On te rembourse !' ('Satisfait ou remboursé' trop long pour la fin)"
   ]
  }
 }

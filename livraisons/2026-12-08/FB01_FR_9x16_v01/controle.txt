@@ -6,6 +6,6 @@ OK     :
   - sous-titres de moins de 0,4 s : aucun
   - trous de voix absents de la source : aucun
 ALERTE :
-  - phrases plus longues que leur fenêtre : S3 (1.78 s pour 1.42 s), S14 (1.90 s pour 1.79 s)
+  - phrases plus longues que leur fenêtre : S3 (1.78 s pour 1.42 s), S14 (1.90 s pour 1.79 s), S21 (1.78 s pour 1.61 s)
 À vérifier à la main (non automatisable) : fidélité de la voix à l'écoute, logo ou texte d'origine sur les micro-plans, qualité des plans remplacés.
 planche : travail/FB01/controle_planche.jpg
