@@ -126,7 +126,8 @@
    "Bruitage Fish Audio : bibliothèque gratuite sans feux d'artifice -> generate_sound_effect (5 000 crédits forfait)",
    "Encadrés repérés par détection de blanc (scipy) sur src miroir ; blocs manuels",
    "Contrôle : fausse alerte texte visible (points blancs d'une couverture), images 274 et 292",
-   "4:5 : recadrage y=100 (et non 170) pour garder les encadrés du haut (y=121)"
+   "4:5 : recadrage y=100 (et non 170) pour garder les encadrés du haut (y=121)",
+   "Retour élève : 1er bruitage inaudible / 'on dirait un bug' (ambiance -23 LUFS, sans pics) -> 2e bruitage feux d'artifice nets, mixé à -17 LUFS (5 000 crédits de plus)"
   ]
  }
 }
