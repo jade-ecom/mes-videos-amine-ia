@@ -1,10 +1,10 @@
 OK     :
   - format 720x1280 identique à la source
   - durée vidéo 41.79 s / source 41.79 s = 100.0 %
+  - mots affichés contre voix : 0 écart(s) notable(s)
   - sous-titres de moins de 0,4 s : aucun
   - trous de voix absents de la source : aucun
 ALERTE :
-  - mots affichés contre voix : 1 écart(s) notable(s) [('au début j ai pas compris avec des friandises si écoute', '')]
-  - phrases plus longues que leur fenêtre : S2 (0.89 s pour 0.67 s), S3 (1.75 s pour 1.60 s), S7 (0.70 s pour 0.46 s), S14 (1.64 s pour 1.46 s), S19 (1.72 s pour 1.57 s)
+  - phrases plus longues que leur fenêtre : S2 (0.89 s pour 0.83 s), S3 (1.54 s pour 1.47 s)
 À vérifier à la main (non automatisable) : fidélité de la voix à l'écoute, logo ou texte d'origine sur les micro-plans, qualité des plans remplacés.
 planche : travail/FB02/controle_planche.jpg

@@ -24,16 +24,14 @@
   {
    "id": "S3",
    "texte": "Elle avait déjà tout essayé.",
-   "debut": 3.048,
-   "fin_fenetre": 4.9,
-   "vitesse": 0.95
+   "debut": 3.208,
+   "fin_fenetre": 4.9
   },
   {
    "id": "S4",
    "texte": "Volets fermés.",
-   "debut": 4.65,
-   "fin_fenetre": 6.08,
-   "vitesse": 0.95
+   "debut": 4.681,
+   "fin_fenetre": 6.08
   },
   {
    "id": "S5",
@@ -58,9 +56,8 @@
   {
    "id": "S8",
    "texte": "Même un cachet.",
-   "debut": 9.26,
-   "fin_fenetre": 10.78,
-   "vitesse": 0.95
+   "debut": 9.518,
+   "fin_fenetre": 10.78
   },
   {
    "id": "S9",
@@ -71,9 +68,8 @@
   {
    "id": "S10",
    "texte": "Rien n'a protégé mes oreilles.",
-   "debut": 11.821,
-   "fin_fenetre": 14.24,
-   "vitesse": 0.95
+   "debut": 12.135,
+   "fin_fenetre": 14.24
   },
   {
    "id": "S11",
@@ -85,9 +81,8 @@
   {
    "id": "S12",
    "texte": "Des heures.",
-   "debut": 16.03,
-   "fin_fenetre": 17.2,
-   "vitesse": 0.95
+   "debut": 16.234,
+   "fin_fenetre": 17.2
   },
   {
    "id": "S13",
@@ -98,23 +93,20 @@
   {
    "id": "S14",
    "texte": "À minuit, c'est la fête.",
-   "debut": 19.044,
-   "fin_fenetre": 20.82,
-   "vitesse": 0.95
+   "debut": 19.274,
+   "fin_fenetre": 20.82
   },
   {
    "id": "S15",
    "texte": "Maman tient bon.",
-   "debut": 20.5,
-   "fin_fenetre": 22.04,
-   "vitesse": 0.95
+   "debut": 20.76,
+   "fin_fenetre": 22.04
   },
   {
    "id": "S16",
    "texte": "Pour moi.",
-   "debut": 21.869,
-   "fin_fenetre": 22.82,
-   "vitesse": 0.95
+   "debut": 22.015,
+   "fin_fenetre": 22.82
   },
   {
    "id": "S17",
@@ -125,9 +117,8 @@
   {
    "id": "S18",
    "texte": "Au début, j'ai pas compris.",
-   "debut": 25.307,
-   "fin_fenetre": 27.54,
-   "vitesse": 0.95
+   "debut": 25.365,
+   "fin_fenetre": 27.54
   },
   {
    "id": "S19",
@@ -137,10 +128,9 @@
   },
   {
    "id": "S20",
-   "texte": "Écoute…",
-   "debut": 28.985,
-   "fin_fenetre": 30.46,
-   "vitesse": 0.95
+   "texte": "Écoute.",
+   "debut": 29.276,
+   "fin_fenetre": 30.46
   },
   {
    "id": "S21",
@@ -163,16 +153,14 @@
   {
    "id": "S24",
    "texte": "Tu peux me lâcher, Maman.",
-   "debut": 35.507,
-   "fin_fenetre": 37.38,
-   "vitesse": 0.95
+   "debut": 35.505,
+   "fin_fenetre": 37.38
   },
   {
    "id": "S25",
    "texte": "Je dors déjà.",
-   "debut": 37.14,
-   "fin_fenetre": 38.48,
-   "vitesse": 0.95
+   "debut": 37.352,
+   "fin_fenetre": 38.48
   },
   {
    "id": "S26",
@@ -436,7 +424,7 @@
  "bilan": {
   "duree_source_s": 41.88,
   "vmake_s": 42,
-  "caracteres_elevenlabs": 5909,
+  "caracteres_elevenlabs": 6144,
   "replicate_appels": 1,
   "reprises": 14,
   "problemes": [
@@ -451,7 +439,8 @@
    "Balises d'émotion abandonnées (prononcées ou font monter la voix) ; vitesse par phrase calculée sur la durée source (×0,88)",
    "Fish Audio coupe le dernier mot des phrases très courtes à vitesse < 0,85 : phrases allongées d'un mot ('C'est pour Maman.', 'Puis des gouttes.')",
    "Fish Audio 429 si plus d'une demande à la fois : générer les essais un par un",
-   "Retour élève : 2-3 phrases 'au ralenti' (vitesse 0,75) -> plancher de vitesse 0,95"
+   "Retour élève : 2-3 phrases 'au ralenti' (vitesse 0,75) -> plancher de vitesse 0,95",
+   "Retour élève : voix encore ralentie par moments -> toutes les phrases à vitesse 1,0 (la voix B, posée, n'a pas besoin de ralentissement ; ne pas viser la durée source par la vitesse)"
   ]
  }
 }
