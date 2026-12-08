@@ -3,7 +3,7 @@
  "langue_source": "de",
  "langue_cible": "fr",
  "voix": {
-  "id": "415a7fb834294f24a9cb4f68bf16c3d1",
+  "id": "45219ba2aa6d49e48e33bf2a55153aca",
   "repli_id": "",
   "vitesse_max": 1.07
  },
@@ -11,173 +11,180 @@
   {
    "id": "S1",
    "texte": "Ce réveillon, je porte ça.",
-   "debut": 0.46,
+   "debut": 0.3,
    "fin_fenetre": 2.44
   },
   {
    "id": "S2",
-   "texte": "Pour Maman.",
-   "debut": 2.4,
+   "texte": "C'est pour Maman.",
+   "debut": 2.38,
    "fin_fenetre": 3.3,
    "vitesse": 1.0
   },
   {
    "id": "S3",
    "texte": "Elle avait déjà tout essayé.",
-   "debut": 3.115,
-   "fin_fenetre": 4.9
+   "debut": 3.019,
+   "fin_fenetre": 4.9,
+   "vitesse": 0.88
   },
   {
    "id": "S4",
    "texte": "Volets fermés.",
-   "debut": 4.769,
-   "fin_fenetre": 6.08
+   "debut": 4.64,
+   "fin_fenetre": 6.08,
+   "vitesse": 0.75
   },
   {
    "id": "S5",
-   "texte": "Bruit blanc à fond.",
-   "debut": 5.914,
-   "fin_fenetre": 7.6
+   "texte": "Le bruit blanc à fond.",
+   "debut": 5.968,
+   "fin_fenetre": 7.6,
+   "vitesse": 1.0
   },
   {
    "id": "S6",
-   "texte": "L'autoroute, la nuit.",
-   "debut": 7.38,
-   "fin_fenetre": 8.86,
-   "vitesse": 1.07
+   "texte": "L'autoroute en pleine nuit.",
+   "debut": 7.53,
+   "fin_fenetre": 8.86
   },
   {
    "id": "S7",
-   "texte": "Des gouttes.",
-   "debut": 8.848,
-   "fin_fenetre": 9.6
+   "texte": "Puis des gouttes.",
+   "debut": 8.796,
+   "fin_fenetre": 9.6,
+   "vitesse": 1.0
   },
   {
    "id": "S8",
    "texte": "Même un cachet.",
-   "debut": 9.515,
+   "debut": 9.64,
    "fin_fenetre": 10.78,
-   "vitesse": 1.0
+   "vitesse": 0.88
   },
   {
    "id": "S9",
    "texte": "J'entends quatre fois mieux.",
-   "debut": 10.745,
+   "debut": 10.629,
    "fin_fenetre": 12.1
   },
   {
    "id": "S10",
    "texte": "Rien n'a protégé mes oreilles.",
-   "debut": 11.86,
-   "fin_fenetre": 14.24
+   "debut": 11.744,
+   "fin_fenetre": 14.24,
+   "vitesse": 0.75
   },
   {
    "id": "S11",
    "texte": "Au final, elle me serre dans la salle de bain.",
-   "debut": 14.076,
-   "fin_fenetre": 16.3
+   "debut": 13.981,
+   "fin_fenetre": 16.3,
+   "vitesse": 1.07
   },
   {
    "id": "S12",
-   "texte": "Des heures…",
-   "debut": 16.228,
+   "texte": "Des heures.",
+   "debut": 15.976,
    "fin_fenetre": 17.2,
-   "vitesse": 1.0
+   "vitesse": 0.75
   },
   {
    "id": "S13",
    "texte": "Elle a peur que mon cœur s'arrête.",
-   "debut": 17.193,
+   "debut": 17.15,
    "fin_fenetre": 19.3
   },
   {
    "id": "S14",
    "texte": "À minuit, c'est la fête.",
-   "debut": 19.231,
-   "fin_fenetre": 20.82
+   "debut": 19.094,
+   "fin_fenetre": 20.82,
+   "vitesse": 0.75
   },
   {
    "id": "S15",
    "texte": "Maman tient bon.",
-   "debut": 20.734,
-   "fin_fenetre": 22.04
+   "debut": 20.995,
+   "fin_fenetre": 22.04,
+   "vitesse": 0.84
   },
   {
    "id": "S16",
    "texte": "Pour moi.",
-   "debut": 22.079,
-   "fin_fenetre": 22.82
+   "debut": 21.915,
+   "fin_fenetre": 22.82,
+   "vitesse": 0.75
   },
   {
    "id": "S17",
    "texte": "Et puis, il y a eu ça.",
-   "debut": 22.613,
-   "fin_fenetre": 25.58,
-   "vitesse": 1.0
+   "debut": 22.735,
+   "fin_fenetre": 25.58
   },
   {
    "id": "S18",
    "texte": "Au début, j'ai pas compris.",
-   "debut": 25.491,
-   "fin_fenetre": 27.54
+   "debut": 25.34,
+   "fin_fenetre": 27.54,
+   "vitesse": 0.75
   },
   {
    "id": "S19",
    "texte": "Avec des friandises, si.",
-   "debut": 27.434,
+   "debut": 27.678,
    "fin_fenetre": 29.3
   },
   {
    "id": "S20",
-   "texte": "Écoute.",
-   "debut": 29.207,
-   "fin_fenetre": 30.46
+   "texte": "Écoute…",
+   "debut": 29.482,
+   "fin_fenetre": 30.46,
+   "vitesse": 0.75
   },
   {
    "id": "S21",
-   "texte": "Le boum, il est là.",
-   "debut": 30.416,
-   "fin_fenetre": 31.86,
-   "vitesse": 1.0
+   "texte": "Le boum est toujours là.",
+   "debut": 30.324,
+   "fin_fenetre": 31.86
   },
   {
    "id": "S22",
-   "texte": "Juste un petit plop.",
-   "debut": 31.433,
-   "fin_fenetre": 33.48,
-   "vitesse": 1.0
+   "texte": "Juste un petit plop étouffé.",
+   "debut": 31.717,
+   "fin_fenetre": 33.48
   },
   {
    "id": "S23",
-   "texte": "À minuit, sur ses genoux.",
-   "debut": 33.489,
-   "fin_fenetre": 35.78,
-   "vitesse": 1.0
+   "texte": "À minuit, je suis sur ses genoux.",
+   "debut": 33.403,
+   "fin_fenetre": 35.78
   },
   {
    "id": "S24",
    "texte": "Tu peux me lâcher, Maman.",
-   "debut": 35.771,
-   "fin_fenetre": 37.38
+   "debut": 35.615,
+   "fin_fenetre": 37.38,
+   "vitesse": 0.75
   },
   {
    "id": "S25",
    "texte": "Je dors déjà.",
-   "debut": 37.42,
-   "fin_fenetre": 38.48
+   "debut": 37.195,
+   "fin_fenetre": 38.48,
+   "vitesse": 0.75
   },
   {
    "id": "S26",
    "texte": "Ton chien reste stressé ?",
-   "debut": 38.398,
+   "debut": 38.441,
    "fin_fenetre": 39.96
   },
   {
    "id": "S27",
-   "texte": "On te rembourse !",
-   "debut": 39.847,
-   "fin_fenetre": 41.71,
-   "vitesse": 1.0
+   "texte": "On te rembourse.",
+   "debut": 39.812,
+   "fin_fenetre": 41.71
   }
  ],
  "mix": {
@@ -245,30 +252,67 @@
      1002
     ],
     "rect": [
-     85,
+     86,
+     529,
+     640,
+     603
+    ],
+    "remplir": [
+     0,
+     0,
+     0
+    ],
+    "rayon": 37
+   },
+   {
+    "images": [
+     918,
+     1002
+    ],
+    "rect": [
+     80,
      522,
-     635,
+     636,
      598
     ],
     "remplir": [
-     246,
-     206,
-     38
+     0,
+     0,
+     0
     ],
-    "rayon": 36,
+    "rayon": 38
+   },
+   {
+    "images": [
+     918,
+     1002
+    ],
+    "rect": [
+     85,
+     527,
+     631,
+     593
+    ],
+    "remplir": [
+     248,
+     212,
+     32
+    ],
+    "rayon": 33,
     "lignes": [
      {
       "texte": "À commander avant le Nouvel An.",
-      "x": 360,
-      "y": 560,
+      "x": 358,
+      "y": 561,
       "taille": 31,
       "graisse": 700,
       "couleur": [
-       20,
-       20,
-       20
+       15,
+       15,
+       15
       ],
-      "largeur": 500
+      "largeur": 500,
+      "police": "/root/.fonts/Poppins-Bold.ttf"
      }
     ]
    }
@@ -281,12 +325,13 @@
     ],
     "lignes": [
      "Ce réveillon, je porte ça.",
-     "Pour Maman."
+     "C'est pour Maman."
     ],
     "y": 276,
-    "taille": 32,
+    "taille": 31,
     "interligne": 1.3,
-    "largeur": 620
+    "largeur": 620,
+    "police": "/root/.fonts/Poppins-SemiBold.ttf"
    },
    {
     "images": [
@@ -296,10 +341,15 @@
     "lignes": [
      "NEVYLIA"
     ],
-    "y": 315,
-    "taille": 84,
-    "trait": 6,
-    "largeur": 560
+    "y": 318,
+    "taille": 86,
+    "trait": 8,
+    "decalage": [
+     3,
+     4
+    ],
+    "largeur": 520,
+    "police": "/root/.fonts/Poppins-ExtraBold.ttf"
    },
    {
     "images": [
@@ -309,10 +359,15 @@
     "lignes": [
      "Casque anti-bruit pour chiens"
     ],
-    "y": 432,
-    "taille": 42,
-    "trait": 4,
-    "largeur": 600
+    "y": 428,
+    "taille": 40,
+    "trait": 5,
+    "decalage": [
+     2,
+     3
+    ],
+    "largeur": 600,
+    "police": "/root/.fonts/Poppins-Bold.ttf"
    },
    {
     "images": [
@@ -322,16 +377,21 @@
     "lignes": [
      "Adoré par plus de 10 000 chiens"
     ],
-    "y": 484,
-    "taille": 33,
-    "trait": 4,
-    "largeur": 600
+    "y": 482,
+    "taille": 31,
+    "trait": 5,
+    "decalage": [
+     2,
+     3
+    ],
+    "largeur": 580,
+    "police": "/root/.fonts/Poppins-Bold.ttf"
    }
   ],
   "sous_titres": {
    "mode": "phrase",
    "y": 950,
-   "taille": 36,
+   "taille": 32,
    "couleur": [
     255,
     255,
@@ -354,7 +414,8 @@
    "ids_exclus": [
     "S1",
     "S2"
-   ]
+   ],
+   "police": "/root/.fonts/Poppins-SemiBold.ttf"
   }
  },
  "marque": "NEVYLIA",
@@ -368,23 +429,28 @@
    "Adoré par plus de 10 000 chiens",
    "À commander avant le Nouvel An.",
    "Ce réveillon, je porte ça.",
-   "Pour Maman."
+   "C'est pour Maman."
   ]
  },
  "notes": "Même pub que FB01 avec un autre chien (teckel à poils durs, voix d'homme grave ~110 Hz). Type 2 + carte de fin. Brief repris de FB01 sur demande explicite de l'élève ('fais exactement pareil').",
  "bilan": {
   "duree_source_s": 41.88,
   "vmake_s": 42,
-  "caracteres_elevenlabs": 2003,
+  "caracteres_elevenlabs": 5690,
   "replicate_appels": 1,
-  "reprises": 6,
+  "reprises": 14,
   "problemes": [
    "Vmake : de nouveau 3 images perdues au milieu (241, 481, 723), recalage manuel (même motif que FB01)",
    "Replicate : appel de prédiction en curl (urllib refusé, Cloudflare 1010)",
    "Voix : clone écarté (accent) ; 8 voix publiques FR testées, triées par hauteur (source ~110 Hz), l'élève a choisi 415a7fb8 'voix grave'",
    "Avec cette voix, certaines balises d'émotion sont prononcées ('interested', 'satisfied', 'sad' -> 'fad', 'moved') : retirées sur ces phrases",
    "Analyse : la fin (25-40 s) était un seul bloc ; retranscription Groq mot à mot pour découper",
-   "Version 4:5 demandée par l'élève : recadrage centré 720x900 (y 170)"
+   "Version 4:5 demandée par l'élève : recadrage centré 720x900 (y 170)",
+   "Retour élève : écran de fin pas fidèle -> Poppins (téléchargée dans ~/.fonts), contour épais, bouton jaune à bordure noire + ombre",
+   "Retour élève : voix (4) pas ressemblante sur toute la vidéo : mesurée 127 Hz et très mélodique contre 110 Hz monotone ; 14 voix comparées (hauteur médiane + écart 20-80 %), voix B 45219ba2 'Narrateur Calme' choisie",
+   "Balises d'émotion abandonnées (prononcées ou font monter la voix) ; vitesse par phrase calculée sur la durée source (×0,88)",
+   "Fish Audio coupe le dernier mot des phrases très courtes à vitesse < 0,85 : phrases allongées d'un mot ('C'est pour Maman.', 'Puis des gouttes.')",
+   "Fish Audio 429 si plus d'une demande à la fois : générer les essais un par un"
   ]
  }
 }
