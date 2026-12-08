@@ -1,0 +1,132 @@
+{
+ "ref": "FB03",
+ "langue_source": "de",
+ "langue_cible": "fr",
+ "voix": {
+  "id": "",
+  "repli_id": "",
+  "vitesse_max": 1.07
+ },
+ "lignes": [],
+ "mix": {
+  "fond": "bruitage généré Fish Audio (sans musique)"
+ },
+ "rendu": {
+  "blocs": [
+   {
+    "images": [
+     0,
+     62
+    ],
+    "lignes": [
+     [
+      "J'aurais aimé découvrir ça\nbien plus tôt..😔",
+      [
+       81,
+       121,
+       639,
+       244
+      ]
+     ]
+    ],
+    "taille": 38
+   },
+   {
+    "images": [
+     63,
+     128
+    ],
+    "lignes": [
+     [
+      "Parce que pour lui, un feu d'artifice,\nc'est comme un coup de feu\njuste à côté de l'oreille 😔",
+      [
+       15,
+       149,
+       705,
+       330
+      ]
+     ]
+    ],
+    "taille": 36
+   },
+   {
+    "images": [
+     129,
+     218
+    ],
+    "lignes": [
+     [
+      "C'est pour ça qu'on a créé\nNEVYLIA.❤️",
+      [
+       106,
+       280,
+       614,
+       383
+      ]
+     ]
+    ],
+    "taille": 38
+   },
+   {
+    "images": [
+     219,
+     299
+    ],
+    "lignes": [
+     [
+      "✅ Sans cachets, sans sédatifs",
+      [
+       129,
+       600,
+       590,
+       675
+      ]
+     ]
+    ],
+    "taille": 36
+   },
+   {
+    "images": [
+     300,
+     390
+    ],
+    "lignes": [
+     [
+      "📦 Commande aujourd'hui et habitue ton chien",
+      [
+       82,
+       269,
+       638,
+       341
+      ]
+     ]
+    ],
+    "taille": 33
+   }
+  ]
+ },
+ "marque": "NEVYLIA",
+ "produit": "Casque anti-bruit pour chiens",
+ "site": "",
+ "offre": "aucune dans la source",
+ "controle": {
+  "sans_voix": [
+   "J'aurais aimé découvrir ça bien plus tôt..😔"
+  ]
+ },
+ "notes": "Pub sans voix : 5 encadrés blancs (texte noir + émojis), pas de Vmake. Miroir 0-299 (10 s à 30 i/s). Son : bruitage généré Fish Audio (intérieur calme + feux d'artifice lointains), pas de musique (demande élève).",
+ "bilan": {
+  "duree_source_s": 13.14,
+  "vmake_s": 0,
+  "caracteres_elevenlabs": 0,
+  "replicate_appels": 0,
+  "reprises": 0,
+  "problemes": [
+   "Pas de voix : analyse.py ne trouve aucune phrase ; fiche sans lignes, mix.wav fait à la main depuis un bruitage",
+   "Bruitage Fish Audio : bibliothèque gratuite sans feux d'artifice -> generate_sound_effect (5 000 crédits forfait)",
+   "Encadrés repérés par détection de blanc (scipy) sur src miroir ; blocs manuels",
+   "Contrôle : fausse alerte texte visible (points blancs d'une couverture), images 274 et 292",
+   "4:5 : recadrage y=100 (et non 170) pour garder les encadrés du haut (y=121)"
+  ]
+ }
+}
