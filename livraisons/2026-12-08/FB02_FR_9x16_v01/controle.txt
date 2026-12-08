@@ -1,0 +1,10 @@
+OK     :
+  - format 720x1280 identique à la source
+  - durée vidéo 41.79 s / source 41.79 s = 100.0 %
+  - sous-titres de moins de 0,4 s : aucun
+  - trous de voix absents de la source : aucun
+ALERTE :
+  - mots affichés contre voix : 1 écart(s) notable(s) [('volets fermés', 'le volet fermé')]
+  - phrases plus longues que leur fenêtre : S9 (1.18 s pour 1.12 s), S21 (1.18 s pour 1.02 s), S25 (1.10 s pour 0.98 s)
+À vérifier à la main (non automatisable) : fidélité de la voix à l'écoute, logo ou texte d'origine sur les micro-plans, qualité des plans remplacés.
+planche : travail/FB02/controle_planche.jpg
