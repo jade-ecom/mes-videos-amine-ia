@@ -1,0 +1,37 @@
+<div class="nv-benef" aria-label="Avantages de la lampe">
+  <div class="nv-benef__track">
+    {%- for i in (1..2) -%}
+    <ul class="nv-benef__group"{% if i == 2 %} aria-hidden="true"{% endif %}>
+      <li>💡 Chaque pièce enfin facile à voir</li>
+      <li>🎨 3 teintes de lumière réglables</li>
+      <li>🔋 Sans fil, pied lesté qui ne bouge pas</li>
+      <li>💡 Chaque pièce enfin facile à voir</li>
+      <li>🎨 3 teintes de lumière réglables</li>
+      <li>🔋 Sans fil, pied lesté qui ne bouge pas</li>
+    </ul>
+    {%- endfor -%}
+  </div>
+</div>
+
+<style>
+  .nv-benef{
+    --nv-speed:28s;                 /* vitesse : plus petit = plus rapide */
+    position:relative;overflow:hidden;width:100%;
+    margin:18px 0;padding:14px 0;
+    background:#111;color:#fff;border-radius:16px;
+    pointer-events:none;user-select:none;   /* figée : pas de swipe, pas de clic */
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+            mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+  }
+  .nv-benef__track{display:flex;width:max-content;animation:nv-ltr var(--nv-speed) linear infinite;}
+  .nv-benef__group{display:flex;flex-shrink:0;margin:0;padding:0;list-style:none;}
+  .nv-benef__group li{
+    display:flex;align-items:center;white-space:nowrap;
+    padding:0 28px;font-family:Montserrat,sans-serif;
+    font-size:15px;font-weight:700;letter-spacing:.01em;
+  }
+  .nv-benef__group li::after{content:"";width:6px;height:6px;border-radius:50%;background:#fff;opacity:.45;margin-left:56px;}
+  /* gauche -> droite */
+  @keyframes nv-ltr{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+  @media (max-width:749px){.nv-benef__group li{font-size:13.5px;padding:0 20px}.nv-benef__group li::after{margin-left:40px}}
+</style>

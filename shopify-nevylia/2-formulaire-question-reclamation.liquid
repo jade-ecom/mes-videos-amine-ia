@@ -1,0 +1,91 @@
+<div class="nv-contact" id="nv-contact">
+  <h2 class="nv-contact__title">Une question ou une réclamation ?</h2>
+  <p class="nv-contact__sub">Écris-nous, notre équipe te répond sous 24 h (jours ouvrés).</p>
+
+  {%- form 'contact', id: 'nv-contact-form', class: 'nv-contact__form' -%}
+    {%- if form.posted_successfully? -%}
+      <div class="nv-contact__alert nv-contact__alert--ok" role="status">
+        ✅ Merci ! Ton message a bien été envoyé, on te répond très vite.
+      </div>
+    {%- elsif form.errors -%}
+      <div class="nv-contact__alert nv-contact__alert--err" role="alert">
+        ⚠️ Vérifie ton adresse e-mail et les champs obligatoires.
+      </div>
+    {%- endif -%}
+
+    <input type="hidden" name="contact[Produit]" value="{{ product.title | escape }}">
+
+    <div class="nv-contact__motif" role="radiogroup" aria-label="Motif">
+      <label><input type="radio" name="contact[Motif]" value="Question" checked><span>❓ Question</span></label>
+      <label><input type="radio" name="contact[Motif]" value="Réclamation"><span>📦 Réclamation</span></label>
+    </div>
+
+    <div class="nv-contact__row">
+      <div class="nv-contact__field">
+        <label for="nv-prenom">Prénom *</label>
+        <input id="nv-prenom" type="text" name="contact[Prénom]" autocomplete="given-name" required>
+      </div>
+      <div class="nv-contact__field">
+        <label for="nv-nom">Nom *</label>
+        <input id="nv-nom" type="text" name="contact[Nom]" autocomplete="family-name" required>
+      </div>
+    </div>
+
+    <div class="nv-contact__field">
+      <label for="nv-email">E-mail *</label>
+      <input id="nv-email" type="email" name="contact[email]" autocomplete="email" required
+        value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}">
+    </div>
+
+    <div class="nv-contact__row">
+      <div class="nv-contact__field">
+        <label for="nv-tel">Téléphone</label>
+        <input id="nv-tel" type="tel" name="contact[Téléphone]" autocomplete="tel">
+      </div>
+      <div class="nv-contact__field">
+        <label for="nv-cmd">N° de commande</label>
+        <input id="nv-cmd" type="text" name="contact[Numéro de commande]" placeholder="ex : #1024">
+      </div>
+    </div>
+
+    <div class="nv-contact__field">
+      <label for="nv-msg">Message *</label>
+      <textarea id="nv-msg" name="contact[body]" rows="5" required placeholder="Décris ta question ou ton problème…"></textarea>
+    </div>
+
+    <button type="submit" class="nv-contact__btn">Envoyer le message</button>
+    <p class="nv-contact__legal">* Champs obligatoires. Tes données servent uniquement à te répondre.</p>
+  {%- endform -%}
+</div>
+
+<style>
+  .nv-contact{margin:28px 0;padding:24px 20px;border:2px solid #e6e6e6;border-radius:16px;background:#fff;font-family:Montserrat,sans-serif;color:#111;}
+  .nv-contact__title{margin:0 0 6px;font-size:21px;font-weight:800;line-height:1.25;}
+  .nv-contact__sub{margin:0 0 18px;font-size:14px;color:#666;}
+  .nv-contact__form{display:flex;flex-direction:column;gap:14px;}
+  .nv-contact__motif{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .nv-contact__motif label{cursor:pointer;}
+  .nv-contact__motif input{position:absolute;opacity:0;pointer-events:none;}
+  .nv-contact__motif span{display:block;text-align:center;padding:12px 8px;border:2px solid #e6e6e6;border-radius:12px;font-size:14px;font-weight:700;transition:.15s;}
+  .nv-contact__motif input:checked + span{border-color:#111;background:#f3f3f3;}
+  .nv-contact__motif input:focus-visible + span{outline:2px solid #111;outline-offset:2px;}
+  .nv-contact__row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .nv-contact__field{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .nv-contact__field label{font-size:13px;font-weight:700;}
+  .nv-contact__field input,.nv-contact__field textarea{
+    width:100%;box-sizing:border-box;padding:13px 14px;font:inherit;font-size:16px;color:#111;
+    background:#fff;border:2px solid #e6e6e6;border-radius:12px;outline:none;transition:border-color .15s;
+  }
+  .nv-contact__field textarea{resize:vertical;min-height:120px;}
+  .nv-contact__field input:focus,.nv-contact__field textarea:focus{border-color:#111;}
+  .nv-contact__btn{
+    margin-top:4px;padding:17px;border:0;border-radius:12px;background:#111;color:#fff;cursor:pointer;
+    font:inherit;font-size:15px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;transition:opacity .15s;
+  }
+  .nv-contact__btn:hover{opacity:.88;}
+  .nv-contact__legal{margin:0;font-size:12px;color:#888;text-align:center;}
+  .nv-contact__alert{padding:13px 14px;border-radius:12px;font-size:14px;font-weight:600;}
+  .nv-contact__alert--ok{background:#d0f6ca;color:#1d6b12;}
+  .nv-contact__alert--err{background:#fde2e2;color:#a01d1d;}
+  @media (max-width:420px){.nv-contact__row{grid-template-columns:1fr;}}
+</style>
