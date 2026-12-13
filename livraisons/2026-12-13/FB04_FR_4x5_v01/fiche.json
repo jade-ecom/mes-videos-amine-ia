@@ -128,7 +128,11 @@
    "max_car_ligne": 32,
    "police": "/root/.fonts/Poppins-SemiBold.ttf",
    "max_mots": 4,
-   "max_car": 24
+   "max_car": 24,
+   "images": [
+    70,
+    1004
+   ]
   },
   "patches": [
    {
@@ -192,7 +196,8 @@
    "Vmake : pas de perte d'images cette fois (1005/1005) ; zones auto à retourner (miroir) sur les 300 premières images, + zone du titre ajoutée images 0-7 (fondu d'apparition non détecté)",
    "Voix FR plus rapide que l'originale : S4, S5, S6, S8 allongées pour éviter les silences ; restent 2 pauses d'environ 1 s",
    "Replicate : séparation en curl (urllib refusé, Cloudflare 1010)",
-   "4:5 : titres et bouton de fin remontés (rendu séparé) puis recadrage 720x900 y=160"
+   "4:5 : titres et bouton de fin remontés (rendu séparé) puis recadrage 720x900 y=160",
+   "Élève : sous-titres en haut et en bas en même temps au début -> sous-titres du bas masqués pendant le titre (images 0-69)"
   ]
  }
 }
