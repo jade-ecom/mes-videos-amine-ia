@@ -1,0 +1,9 @@
+OK     :
+  - durée vidéo 10.00 s / source 10.00 s = 100.0 %
+  - phrases plus longues que leur fenêtre : aucune
+  - trous de voix absents de la source : aucun
+ALERTE :
+  - dimensions 720x1280 ≠ source 720x1072
+À vérifier à la main (non automatisable) : fidélité de la voix à l'écoute, logo ou texte d'origine sur les micro-plans, qualité des plans remplacés.
+NOTE : dimensions voulues (source 720x1072 ; livrables 9:16 = agrandi 860x1280 puis coupé au centre, 4:5 = recadrage 720x900 y=86). Pas de voix. Reste d'effacement (point blanc 133-147,279-284) bouché par un patch, vérifié à l'image.
+NOTE : texte de la boîte de puzzle remis à l'endroit à la main (images 0-144), vérifié à l'image.

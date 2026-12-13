@@ -1,0 +1,163 @@
+{
+ "ref": "FB06",
+ "langue_source": "en",
+ "langue_cible": "fr",
+ "voix": {},
+ "lignes": [],
+ "mix": {
+  "fond": "aucun"
+ },
+ "rendu": {
+  "crf": 17,
+  "zones_vmake": "auto",
+  "textes": [
+   {
+    "images": [
+     0,
+     239
+    ],
+    "lignes": [
+     "La lampe puzzle sans fil"
+    ],
+    "y": 256,
+    "taille": 58,
+    "police": "/root/.fonts/FiraSansCondensed-Bold.ttf",
+    "largeur": 680,
+    "trait": 2,
+    "decalage": [
+     0,
+     2
+    ],
+    "flou": 3.0
+   },
+   {
+    "images": [
+     0,
+     239
+    ],
+    "lignes": [
+     "qui te suit partout"
+    ],
+    "y": 312,
+    "taille": 58,
+    "police": "/root/.fonts/FiraSansCondensed-Bold.ttf",
+    "largeur": 680,
+    "trait": 2,
+    "decalage": [
+     0,
+     2
+    ],
+    "flou": 3.0
+   },
+   {
+    "images": [
+     0,
+     239
+    ],
+    "lignes": [
+     "De la table à la terrasse, jusqu'au canapé."
+    ],
+    "y": 366,
+    "taille": 28,
+    "police": "/root/.fonts/FiraSansCondensed-Medium.ttf",
+    "largeur": 620,
+    "trait": 2,
+    "decalage": [
+     0,
+     1
+    ],
+    "flou": 2.0
+   }
+  ],
+  "patches": [
+   {
+    "images": [
+     0,
+     239
+    ],
+    "rect": [
+     126,
+     273,
+     154,
+     291
+    ],
+    "remplir": "interp"
+   },
+   {
+    "images": [
+     0,
+     239
+    ],
+    "rect": [
+     262,
+     400,
+     458,
+     440
+    ],
+    "remplir": [
+     255,
+     255,
+     255
+    ],
+    "rayon": 5,
+    "lignes": [
+     {
+      "texte": "En savoir plus",
+      "x": 360,
+      "y": 420,
+      "taille": 25,
+      "graisse": 700,
+      "couleur": [
+       0,
+       0,
+       0
+      ],
+      "largeur": 180,
+      "police": "/root/.fonts/FiraSansCondensed-Bold.ttf"
+     }
+    ]
+   }
+  ],
+  "sous_titres": {
+   "mode": "mots",
+   "y": 960,
+   "taille": 30,
+   "images": [
+    99990,
+    99999
+   ]
+  }
+ },
+ "marque": "NEVYLIA",
+ "produit": "Lampe puzzle sans fil",
+ "site": "",
+ "offre": "aucune dans la source",
+ "controle": {
+  "sans_voix": [
+   "La lampe puzzle sans fil",
+   "qui te suit partout",
+   "De la table à la terrasse, jusqu'au canapé.",
+   "En savoir plus"
+  ]
+ },
+ "notes": "Pub sans voix, 10 s, 720x1072, texte anglais fixe. Vidéo entière en miroir. Musique remplacée par une musique générée (Replicate MusicGen melody) sur la mélodie d'origine, à la demande de l'élève.",
+ "bilan": {
+  "duree_source_s": 10.1,
+  "vmake_s": 10,
+  "caracteres_elevenlabs": 0,
+  "replicate_appels": 7,
+  "reprises": 0,
+  "problemes": [
+   "Vmake : 240 images au lieu de 241 (dernière image reprise de la source, avec texte) -> vidéo coupée à 240 images",
+   "Vmake : petit reste blanc fixe entre 'La' et 'lampe' -> patch interp ; d'abord pris à tort pour une lumière du décor",
+   "Son : l'élève ne voulait pas de musique mais 'un son qui y ressemble' ; 4 musiques MusicGen (melody) refusées ('y'a de la musique')",
+   "Ambiance générée par MMAudio (Replicate, vidéo -> son, 'music' en négatif) ; l'élève a choisi la plus discrète mais 'ça grésille' (grillons générés + craquements) -> adeclick + baisse 2-5 kHz",
+   "Oiseaux ajoutés à la demande : son gratuit de la bibliothèque Fish Audio 'Bird 1', bas (-31 LUFS)",
+   "Aperçus vidéo trop lourds pour l'élève ('ça charge') -> renvoyés en mp3 et mp4 légers",
+   "Source 720x1072 (pas 9:16) : 9:16 = agrandissement + coupe des bords, 4:5 = recadrage",
+   "Élève : '1000 pièces' à l'envers sur la boîte (effet du miroir) -> bande du bas de la boîte (1000 + New England Puzzle) remise à l'endroit image par image (images 0-144) : suivi auto raté (bras, mouvement caméra), coins relevés à la main sur 14 images clés + interpolation ; après 110, copie de la bande entière (image 108) car le début sort de l'image",
+   "Élève : la boîte/le 1000 'bouge' (bande corrigée qui tremblait entre images clés) -> bande accrochée au texte de la boîte image par image (ECC translation enchaîné + lissage) ; mouvement mesuré identique à celui de la boîte d'origine",
+   "Élève : redemande la version sans correction de la boîte (1000 à l'envers) -> livrée en v02"
+  ]
+ }
+}
