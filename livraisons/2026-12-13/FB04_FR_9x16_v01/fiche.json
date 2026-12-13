@@ -69,32 +69,6 @@
   "textes": [
    {
     "images": [
-     5,
-     69
-    ],
-    "lignes": [
-     "Peu importe où on met la lampe,"
-    ],
-    "y": 200,
-    "taille": 40,
-    "police": "/root/.fonts/Poppins-SemiBold.ttf",
-    "largeur": 680
-   },
-   {
-    "images": [
-     5,
-     69
-    ],
-    "lignes": [
-     "il y a des ombres…"
-    ],
-    "y": 270,
-    "taille": 40,
-    "police": "/root/.fonts/Poppins-SemiBold.ttf",
-    "largeur": 680
-   },
-   {
-    "images": [
      936,
      1004
     ],
@@ -128,11 +102,7 @@
    "max_car_ligne": 32,
    "police": "/root/.fonts/Poppins-SemiBold.ttf",
    "max_mots": 4,
-   "max_car": 24,
-   "images": [
-    70,
-    1004
-   ]
+   "max_car": 24
   },
   "patches": [
    {
@@ -177,8 +147,6 @@
  "offre": "celle de la source : 'super prix, j'en achète une deuxième' (sans montant)",
  "controle": {
   "sans_voix": [
-   "Peu importe où on met la lampe,",
-   "il y a des ombres…",
    "La lampe puzzle – Nevylia",
    "Regarde comment elle marche"
   ]
@@ -197,7 +165,7 @@
    "Voix FR plus rapide que l'originale : S4, S5, S6, S8 allongées pour éviter les silences ; restent 2 pauses d'environ 1 s",
    "Replicate : séparation en curl (urllib refusé, Cloudflare 1010)",
    "4:5 : titres et bouton de fin remontés (rendu séparé) puis recadrage 720x900 y=160",
-   "Élève : sous-titres en haut et en bas en même temps au début -> sous-titres du bas masqués pendant le titre (images 0-69)"
+   "Élève : texte en haut + sous-titres en bas au début -> titre du haut ('Peu importe où on met la lampe, il y a des ombres…') supprimé à sa demande, sous-titres du bas gardés"
   ]
  }
 }
