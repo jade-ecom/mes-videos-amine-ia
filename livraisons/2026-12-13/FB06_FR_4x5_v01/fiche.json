@@ -155,7 +155,8 @@
    "Oiseaux ajoutés à la demande : son gratuit de la bibliothèque Fish Audio 'Bird 1', bas (-31 LUFS)",
    "Aperçus vidéo trop lourds pour l'élève ('ça charge') -> renvoyés en mp3 et mp4 légers",
    "Source 720x1072 (pas 9:16) : 9:16 = agrandissement + coupe des bords, 4:5 = recadrage",
-   "Élève : '1000 pièces' à l'envers sur la boîte (effet du miroir) -> bande du bas de la boîte (1000 + New England Puzzle) remise à l'endroit image par image (images 0-144) : suivi auto raté (bras, mouvement caméra), coins relevés à la main sur 14 images clés + interpolation ; après 110, copie de la bande entière (image 108) car le début sort de l'image"
+   "Élève : '1000 pièces' à l'envers sur la boîte (effet du miroir) -> bande du bas de la boîte (1000 + New England Puzzle) remise à l'endroit image par image (images 0-144) : suivi auto raté (bras, mouvement caméra), coins relevés à la main sur 14 images clés + interpolation ; après 110, copie de la bande entière (image 108) car le début sort de l'image",
+   "Élève : la boîte/le 1000 'bouge' (bande corrigée qui tremblait entre images clés) -> bande accrochée au texte de la boîte image par image (ECC translation enchaîné + lissage) ; mouvement mesuré identique à celui de la boîte d'origine"
   ]
  }
 }
