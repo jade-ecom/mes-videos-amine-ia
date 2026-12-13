@@ -1,0 +1,144 @@
+{
+ "ref": "FB07",
+ "langue_source": "en",
+ "langue_cible": "fr",
+ "voix": {},
+ "lignes": [],
+ "mix": {
+  "fond": "aucun",
+  "muet": true
+ },
+ "rendu": {
+  "crf": 17,
+  "zones_vmake": "auto",
+  "textes": [
+   {
+    "images": [
+     0,
+     239
+    ],
+    "lignes": [
+     "Vois enfin la différence entre"
+    ],
+    "y": 474,
+    "taille": 41,
+    "police": "/root/.fonts/FiraSans-ExtraBold.ttf",
+    "largeur": 640,
+    "trait": 2,
+    "decalage": [
+     0,
+     2
+    ],
+    "flou": 3.0
+   },
+   {
+    "images": [
+     0,
+     239
+    ],
+    "lignes": [
+     "les teintes proches de ton puzzle"
+    ],
+    "y": 519,
+    "taille": 41,
+    "police": "/root/.fonts/FiraSans-ExtraBold.ttf",
+    "largeur": 640,
+    "trait": 2,
+    "decalage": [
+     0,
+     2
+    ],
+    "flou": 3.0
+   },
+   {
+    "images": [
+     0,
+     239
+    ],
+    "lignes": [
+     "Sans la lumière du plafond qui les écrase"
+    ],
+    "y": 578,
+    "taille": 30,
+    "police": "/root/.fonts/FiraSans-Regular.ttf",
+    "largeur": 640,
+    "trait": 1,
+    "decalage": [
+     0,
+     1
+    ],
+    "flou": 2.0
+   }
+  ],
+  "patches": [
+   {
+    "images": [
+     3,
+     239
+    ],
+    "rect": [
+     258,
+     612,
+     440,
+     662
+    ],
+    "remplir": [
+     255,
+     255,
+     255
+    ],
+    "rayon": 25,
+    "lignes": [
+     {
+      "texte": "En savoir plus",
+      "x": 349,
+      "y": 637,
+      "taille": 26,
+      "graisse": 500,
+      "couleur": [
+       0,
+       0,
+       0
+      ],
+      "largeur": 165,
+      "police": "/root/.fonts/FiraSans-Medium.ttf"
+     }
+    ]
+   }
+  ],
+  "sous_titres": {
+   "mode": "mots",
+   "y": 960,
+   "taille": 30,
+   "images": [
+    99990,
+    99999
+   ]
+  }
+ },
+ "marque": "NEVYLIA",
+ "produit": "Lampe puzzle sans fil",
+ "site": "",
+ "offre": "aucune dans la source",
+ "controle": {
+  "sans_voix": [
+   "Vois enfin la différence entre",
+   "les teintes proches de ton puzzle",
+   "Sans la lumière du plafond qui les écrase",
+   "En savoir plus"
+  ]
+ },
+ "bilan": {
+  "duree_source_s": 10.1,
+  "vmake_s": 10.1,
+  "caracteres_elevenlabs": 0,
+  "replicate_appels": 0,
+  "reprises": 0,
+  "problemes": [
+   "Vidéo muette à la demande de l'élève (piste son silencieuse)",
+   "Vmake a rendu 240 images sur 241 : coupé à 240",
+   "Bouton blanc laissé par Vmake : réutilisé pour « En savoir plus »",
+   "Alerte dimensions 720 vs 704 : mise au format 9:16 / 4:5 en 720 de large, voulue"
+  ]
+ }
+}
