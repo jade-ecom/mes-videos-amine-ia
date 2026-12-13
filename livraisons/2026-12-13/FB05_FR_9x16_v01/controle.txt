@@ -3,6 +3,6 @@ OK     :
   - durée vidéo 36.80 s / source 36.80 s = 100.0 %
   - phrases plus longues que leur fenêtre : aucune
 ALERTE :
-  - trous de voix absents de la source : S10→S12 23.0-24.3 s (source parle 1.3 s)
+  - trous de voix absents de la source : S2→S4 4.4-5.5 s (source parle 1.1 s), S10→S12 23.1-24.3 s (source parle 1.2 s)
 À vérifier à la main (non automatisable) : fidélité de la voix à l'écoute, logo ou texte d'origine sur les micro-plans, qualité des plans remplacés.
 NOTE : sous-titres 'karaoké' dans une bulle blanche posés à part (karaoke.json, 34 sous-titres) et vérifiés à l'image ; le contrôle automatique des mots affichés ne les voit pas.

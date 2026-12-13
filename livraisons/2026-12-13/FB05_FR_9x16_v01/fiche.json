@@ -6,9 +6,9 @@
   "id": "c3e96b742bf34c29a8be5dc87c8fa3c1",
   "repli_id": "",
   "vitesse_max": 1.07,
-  "modele": "s2-pro",
+  "modele": "s2",
   "reprises": 0,
-  "consigne": ""
+  "consigne": "[parle normalement, ton de conversation décontracté et rapide, comme une amie qui raconte, pas chantant]"
  },
  "lignes": [
   {
@@ -20,67 +20,67 @@
   {
    "id": "S2",
    "texte": "Faut les souffler, et c'est même pas joli.",
-   "debut": 2.402,
+   "debut": 2.217,
    "fin_fenetre": 5.6
   },
   {
    "id": "S4",
    "texte": "Puis celles-ci, à allumer une par une.",
-   "debut": 5.432,
+   "debut": 5.467,
    "fin_fenetre": 8.04
   },
   {
    "id": "S5",
    "texte": "Ça marche avec des piles bouton.",
-   "debut": 8.0,
+   "debut": 7.865,
    "fin_fenetre": 9.66
   },
   {
    "id": "S6",
    "texte": "Quand elles sont vides, on jette tout.",
-   "debut": 9.978,
+   "debut": 9.595,
    "fin_fenetre": 11.86
   },
   {
    "id": "S7",
    "texte": "Maintenant, on a ça.",
-   "debut": 12.101,
+   "debut": 11.734,
    "fin_fenetre": 12.94
   },
   {
    "id": "S8",
    "texte": "Et quand elles sont vides, tu les reposes et elles se rechargent.",
-   "debut": 13.711,
+   "debut": 13.144,
    "fin_fenetre": 16.8
   },
   {
    "id": "S9",
    "texte": "Oh, et elles ont une télécommande !",
-   "debut": 16.72,
+   "debut": 16.744,
    "fin_fenetre": 18.52
   },
   {
    "id": "S10",
    "texte": "Je peux mettre un minuteur de deux, quatre, six ou huit heures, en lumière vacillante ou fixe.",
-   "debut": 18.37,
+   "debut": 18.474,
    "fin_fenetre": 24.4
   },
   {
    "id": "S12",
    "texte": "La lumière la plus douce, la plus chaude, la plus jolie.",
-   "debut": 24.299,
+   "debut": 24.305,
    "fin_fenetre": 27.5
   },
   {
    "id": "S13",
    "texte": "Rien à souffler, pas de piles, rien à racheter chaque saison.",
-   "debut": 27.749,
+   "debut": 27.555,
    "fin_fenetre": 31.5
   },
   {
    "id": "S14",
    "texte": "Tu comptes acheter des bougies chauffe-plat ? Garde ton argent, et prends plutôt celles-ci chez Nevylia.",
-   "debut": 31.819,
+   "debut": 31.38,
    "fin_fenetre": 36.8
   }
  ],
@@ -174,9 +174,9 @@
  "bilan": {
   "duree_source_s": 36.96,
   "vmake_s": 37,
-  "caracteres_elevenlabs": 3900,
+  "caracteres_elevenlabs": 6000,
   "replicate_appels": 1,
-  "reprises": 8,
+  "reprises": 10,
   "problemes": [
    "Voix : ~550 voix publiques FR (femme, jeune/moyenne) comparées hauteur + timbre ; 3 proposées, l'élève a choisi B (c3e96b74 'Voice girl', modèle s2-pro)",
    "Voix FR nettement plus lente que l'originale (débit rapide) : texte raccourci et fusionné (S2+S3, S10+S11, S14+S15), vitesse 1.1, 4 phrases accélérées en plus (rubberband 1.08-1.12, sans changer la hauteur)",
@@ -184,7 +184,8 @@
    "Sous-titres d'origine en bulle blanche + mots qui passent du gris au noir : Vmake laisse la bulle vide ; bulle et effet refaits à part (overlay), largeur >= ancienne bulle pour la couvrir ; non vus par controle.py",
    "Vmake : pas de perte d'images (1104/1104) ; zones auto retournées sur les 300 premières images (miroir)",
    "Replicate : séparation en curl (urllib refusé, Cloudflare 1010)",
-   "Pas de musique dans la source (fond -56 dB) : voix seule"
+   "Pas de musique dans la source (fond -56 dB) : voix seule",
+   "Élève : 'elle chante' avec s2-pro -> même voix en modèle s2 + consigne '[parle normalement, ton de conversation décontracté et rapide... pas chantant]' (choix B1 parmi s2 / s1 / speech-1.6) ; texte entier regénéré, plus besoin d'accélérer"
   ]
  }
 }
