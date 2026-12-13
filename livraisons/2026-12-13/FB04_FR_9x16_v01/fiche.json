@@ -1,0 +1,198 @@
+{
+ "ref": "FB04",
+ "langue_source": "sv",
+ "langue_cible": "fr",
+ "voix": {
+  "id": "a0de2b7e080c4580be428bef40775f17",
+  "repli_id": "",
+  "vitesse_max": 1.07,
+  "modele": "s2-pro",
+  "reprises": 0,
+  "consigne": "[voix d'une dame de soixante-dix ans, chaleureuse, naturelle et spontanée]"
+ },
+ "lignes": [
+  {
+   "id": "S1",
+   "texte": "J'adore faire des puzzles.",
+   "debut": 0,
+   "fin_fenetre": 1.76
+  },
+  {
+   "id": "S2",
+   "texte": "Ça me détend vraiment.",
+   "debut": 1.7,
+   "fin_fenetre": 3.9
+  },
+  {
+   "id": "S3",
+   "texte": "Et c'est encore plus sympa quand mes petits-enfants viennent et qu'on cherche ensemble.",
+   "debut": 3.895,
+   "fin_fenetre": 8.62
+  },
+  {
+   "id": "S4",
+   "texte": "Mais c'est souvent le soir qu'on s'y met, et franchement, on voit mal les pièces.",
+   "debut": 8.614,
+   "fin_fenetre": 12.92
+  },
+  {
+   "id": "S5",
+   "texte": "Et peu importe où on met la lampe, il y a toujours des ombres, et on distingue mal les couleurs.",
+   "debut": 13.074,
+   "fin_fenetre": 18.42
+  },
+  {
+   "id": "S6",
+   "texte": "Et puis un jour, j'ai trouvé chez Nevylia une lampe qui donne une lumière complètement différente.",
+   "debut": 18.914,
+   "fin_fenetre": 24.98
+  },
+  {
+   "id": "S7",
+   "texte": "Comme ça, plus aucune ombre.",
+   "debut": 24.976,
+   "fin_fenetre": 26.96
+  },
+  {
+   "id": "S8",
+   "texte": "Et en plus, elle était à un super prix, alors je crois bien que je vais en acheter une deuxième.",
+   "debut": 26.951,
+   "fin_fenetre": 33.4
+  }
+ ],
+ "mix": {
+  "fond": "aucun"
+ },
+ "rendu": {
+  "crf": 17,
+  "zones_vmake": "auto",
+  "textes": [
+   {
+    "images": [
+     5,
+     69
+    ],
+    "lignes": [
+     "Peu importe où on met la lampe,"
+    ],
+    "y": 200,
+    "taille": 40,
+    "police": "/root/.fonts/Poppins-SemiBold.ttf",
+    "largeur": 680
+   },
+   {
+    "images": [
+     5,
+     69
+    ],
+    "lignes": [
+     "il y a des ombres…"
+    ],
+    "y": 270,
+    "taille": 40,
+    "police": "/root/.fonts/Poppins-SemiBold.ttf",
+    "largeur": 680
+   },
+   {
+    "images": [
+     936,
+     1004
+    ],
+    "lignes": [
+     "La lampe puzzle – Nevylia"
+    ],
+    "y": 1075,
+    "taille": 21,
+    "police": "/root/.fonts/Poppins-SemiBold.ttf",
+    "largeur": 500
+   }
+  ],
+  "sous_titres": {
+   "mode": "mots",
+   "y": 793,
+   "taille": 34,
+   "couleur": [
+    255,
+    255,
+    255
+   ],
+   "couleur_ombre": [
+    0,
+    0,
+    0
+   ],
+   "decalage": [
+    1,
+    2
+   ],
+   "max_car_ligne": 32,
+   "police": "/root/.fonts/Poppins-SemiBold.ttf",
+   "max_mots": 4,
+   "max_car": 24
+  },
+  "patches": [
+   {
+    "images": [
+     936,
+     1004
+    ],
+    "rect": [
+     157,
+     1104,
+     563,
+     1178
+    ],
+    "remplir": [
+     255,
+     255,
+     255
+    ],
+    "rayon": 37,
+    "lignes": [
+     {
+      "texte": "Regarde comment elle marche",
+      "x": 360,
+      "y": 1141,
+      "taille": 25,
+      "graisse": 600,
+      "couleur": [
+       15,
+       15,
+       15
+      ],
+      "largeur": 370,
+      "police": "/root/.fonts/Poppins-SemiBold.ttf"
+     }
+    ]
+   }
+  ]
+ },
+ "marque": "NEVYLIA",
+ "produit": "La lampe puzzle",
+ "site": "",
+ "offre": "celle de la source : 'super prix, j'en achète une deuxième' (sans montant)",
+ "controle": {
+  "sans_voix": [
+   "Peu importe où on met la lampe,",
+   "il y a des ombres…",
+   "La lampe puzzle – Nevylia",
+   "Regarde comment elle marche"
+  ]
+ },
+ "notes": "Pub suédoise (lampe puzzle), dame ~70 ans. Miroir des 10 premières secondes (300 images). Voix : voix publique FR a0de2b7e 'Femme mature 1' en modèle s2-pro avec consigne d'âge (clone écarté : accent suédois).",
+ "bilan": {
+  "duree_source_s": 33.5,
+  "vmake_s": 34,
+  "caracteres_elevenlabs": 6700,
+  "replicate_appels": 1,
+  "reprises": 2,
+  "problemes": [
+   "Voix : clone écarté (accent suédois, même en modèles s2/s2-pro et avec consigne 'accent français') ; l'élève a refusé 3 séries d'essais",
+   "Recherche élargie : ~950 voix publiques FR (femme, âgée/mûre) comparées à l'originale par hauteur + timbre (MFCC) à partir de leurs échantillons, puis essais TTS ; choix élève : a0de2b7e 'Femme mature 1' en modèle s2-pro avec consigne '[voix d'une dame de soixante-dix ans...]' (non prononcée)",
+   "Vmake : pas de perte d'images cette fois (1005/1005) ; zones auto à retourner (miroir) sur les 300 premières images, + zone du titre ajoutée images 0-7 (fondu d'apparition non détecté)",
+   "Voix FR plus rapide que l'originale : S4, S5, S6, S8 allongées pour éviter les silences ; restent 2 pauses d'environ 1 s",
+   "Replicate : séparation en curl (urllib refusé, Cloudflare 1010)",
+   "4:5 : titres et bouton de fin remontés (rendu séparé) puis recadrage 720x900 y=160"
+  ]
+ }
+}
